@@ -1,0 +1,746 @@
+[
+  {
+    "role_id": "SD",
+    "role": "Software Developers",
+    "tasks": [
+      {
+        "task_id": "SD-001",
+        "description": "Analyze user needs and software requirements to determine feasibility of design within time and cost constraints."
+      },
+      {
+        "task_id": "SD-002",
+        "description": "Develop or direct software system testing or validation procedures, programming, or documentation."
+      },
+      {
+        "task_id": "SD-003",
+        "description": "Confer with systems analysts, engineers, programmers and others to design systems and to obtain information on project limitations and capabilities, performance requirements and interfaces."
+      },
+      {
+        "task_id": "SD-004",
+        "description": "Modify existing software to correct errors, adapt it to new hardware, or upgrade interfaces and improve performance."
+      },
+      {
+        "task_id": "SD-005",
+        "description": "Prepare reports or correspondence concerning project specifications, activities, or status."
+      },
+      {
+        "task_id": "SD-006",
+        "description": "Analyze information to determine, recommend, and plan installation of a new system or modification of an existing system."
+      },
+      {
+        "task_id": "SD-007",
+        "description": "Store, retrieve, and manipulate data for analysis of system capabilities and requirements."
+      },
+      {
+        "task_id": "SD-008",
+        "description": "Design, develop and modify software systems, using scientific analysis and mathematical models to predict and measure outcomes and consequences of design."
+      },
+      {
+        "task_id": "SD-009",
+        "description": "Determine system performance standards."
+      },
+      {
+        "task_id": "SD-010",
+        "description": "Consult with customers or other departments on project status, proposals, or technical issues, such as software system design or maintenance."
+      },
+      {
+        "task_id": "SD-011",
+        "description": "Confer with data processing or project managers to obtain information on limitations or capabilities for data processing projects."
+      },
+      {
+        "task_id": "SD-012",
+        "description": "Monitor functioning of equipment to ensure system operates in conformance with specifications."
+      },
+      {
+        "task_id": "SD-013",
+        "description": "Coordinate installation of software system."
+      },
+      {
+        "task_id": "SD-014",
+        "description": "Supervise the work of programmers, technologists and technicians and other engineering and scientific personnel."
+      },
+      {
+        "task_id": "SD-015",
+        "description": "Supervise and assign work to programmers, designers, technologists, technicians, or other engineering or scientific personnel."
+      },
+      {
+        "task_id": "SD-016",
+        "description": "Obtain and evaluate information on factors such as reporting formats required, costs, or security needs to determine hardware configuration."
+      },
+      {
+        "task_id": "SD-017",
+        "description": "Train users to use new or modified equipment."
+      }
+    ]
+  },
+  {
+    "role_id": "CNSS",
+    "role": "Computer Network Support Specialists",
+    "tasks": [
+      {
+        "task_id": "CNSS-001",
+        "description": "Back up network data."
+      },
+      {
+        "task_id": "CNSS-002",
+        "description": "Configure security settings or access permissions for groups or individuals."
+      },
+      {
+        "task_id": "CNSS-003",
+        "description": "Analyze and report computer network security breaches or attempted breaches."
+      },
+      {
+        "task_id": "CNSS-004",
+        "description": "Identify the causes of networking problems, using diagnostic testing software and equipment."
+      },
+      {
+        "task_id": "CNSS-005",
+        "description": "Document network support activities."
+      },
+      {
+        "task_id": "CNSS-006",
+        "description": "Configure wide area network (WAN) or local area network (LAN) routers or related equipment."
+      },
+      {
+        "task_id": "CNSS-007",
+        "description": "Install network software, including security or firewall software."
+      },
+      {
+        "task_id": "CNSS-008",
+        "description": "Troubleshoot network or connectivity problems for users or user groups."
+      },
+      {
+        "task_id": "CNSS-009",
+        "description": "Provide telephone support related to networking or connectivity issues."
+      },
+      {
+        "task_id": "CNSS-010",
+        "description": "Evaluate local area network (LAN) or wide area network (WAN) performance data to ensure sufficient availability or speed, to identify network problems, or for disaster recovery purposes."
+      },
+      {
+        "task_id": "CNSS-011",
+        "description": "Analyze network data to determine network usage, disk space availability, or server function."
+      },
+      {
+        "task_id": "CNSS-012",
+        "description": "Perform routine maintenance or standard repairs to networking components or equipment."
+      },
+      {
+        "task_id": "CNSS-013",
+        "description": "Configure and define parameters for installation or testing of local area network (LAN), wide area network (WAN), hubs, routers, switches, controllers, multiplexers, or related networking equipment."
+      },
+      {
+        "task_id": "CNSS-014",
+        "description": "Install new hardware or software systems or components, ensuring integration with existing network systems."
+      },
+      {
+        "task_id": "CNSS-015",
+        "description": "Test computer software or hardware, using standard diagnostic testing equipment and procedures."
+      },
+      {
+        "task_id": "CNSS-016",
+        "description": "Install or repair network cables, including fiber optic cables."
+      },
+      {
+        "task_id": "CNSS-017",
+        "description": "Monitor industry Web sites or publications for information about patches, releases, viruses, or potential problem identification."
+      },
+      {
+        "task_id": "CNSS-018",
+        "description": "Create or update technical documentation for network installations or changes to existing installations."
+      },
+      {
+        "task_id": "CNSS-019",
+        "description": "Train users in procedures related to network applications software or related systems."
+      },
+      {
+        "task_id": "CNSS-020",
+        "description": "Test repaired items to ensure proper operation."
+      },
+      {
+        "task_id": "CNSS-021",
+        "description": "Install and configure wireless networking equipment."
+      },
+      {
+        "task_id": "CNSS-022",
+        "description": "Maintain logs of network activity."
+      },
+      {
+        "task_id": "CNSS-023",
+        "description": "Document help desk requests and resolutions."
+      },
+      {
+        "task_id": "CNSS-024",
+        "description": "Research hardware or software products to meet technical networking or security needs."
+      },
+      {
+        "task_id": "CNSS-025",
+        "description": "Create or revise user instructions, procedures, or manuals."
+      },
+      {
+        "task_id": "CNSS-026",
+        "description": "Run monthly network reports."
+      }
+    ]
+  },
+  {
+    "role_id": "DWS",
+    "role": "Data Warehousing Specialists",
+    "tasks": [
+      {
+        "task_id": "DWS-001",
+        "description": "Develop data warehouse process models, including sourcing, loading, transformation, and extraction."
+      },
+      {
+        "task_id": "DWS-002",
+        "description": "Verify the structure, accuracy, or quality of warehouse data."
+      },
+      {
+        "task_id": "DWS-003",
+        "description": "Map data between source systems, data warehouses, and data marts."
+      },
+      {
+        "task_id": "DWS-004",
+        "description": "Develop and implement data extraction procedures from other systems, such as administration, billing, or claims."
+      },
+      {
+        "task_id": "DWS-005",
+        "description": "Design and implement warehouse database structures."
+      },
+      {
+        "task_id": "DWS-006",
+        "description": "Develop or maintain standards, such as organization, structure, or nomenclature, for the design of data warehouse elements, such as data architectures, models, tools, and databases."
+      },
+      {
+        "task_id": "DWS-007",
+        "description": "Provide or coordinate troubleshooting support for data warehouses."
+      },
+      {
+        "task_id": "DWS-008",
+        "description": "Write new programs or modify existing programs to meet customer requirements, using current programming languages and technologies."
+      },
+      {
+        "task_id": "DWS-009",
+        "description": "Design, implement, or operate comprehensive data warehouse systems to balance optimization of data access with batch loading and resource utilization factors, according to customer requirements."
+      },
+      {
+        "task_id": "DWS-010",
+        "description": "Perform system analysis, data analysis or programming, using a variety of computer languages and procedures."
+      },
+      {
+        "task_id": "DWS-011",
+        "description": "Create supporting documentation, such as metadata and diagrams of entity relationships, business processes, and process flow."
+      },
+      {
+        "task_id": "DWS-012",
+        "description": "Create or implement metadata processes and frameworks."
+      },
+      {
+        "task_id": "DWS-013",
+        "description": "Review designs, codes, test plans, or documentation to ensure quality."
+      },
+      {
+        "task_id": "DWS-014",
+        "description": "Create plans, test files, and scripts for data warehouse testing, ranging from unit to integration testing."
+      },
+      {
+        "task_id": "DWS-015",
+        "description": "Select methods, techniques, or criteria for data warehousing evaluative procedures."
+      },
+      {
+        "task_id": "DWS-016",
+        "description": "Implement business rules via stored procedures, middleware, or other technologies."
+      },
+      {
+        "task_id": "DWS-017",
+        "description": "Prepare functional or technical documentation for data warehouses."
+      },
+      {
+        "task_id": "DWS-018",
+        "description": "Test software systems or applications for software enhancements or new products."
+      }
+    ]
+  },
+  {
+    "role_id": "CISM",
+    "role": "Computer and Information Systems Managers",
+    "tasks": [
+      {
+        "task_id": "CISM-001",
+        "description": "Direct daily operations of department, analyzing workflow, establishing priorities, developing standards and setting deadlines."
+      },
+      {
+        "task_id": "CISM-002",
+        "description": "Meet with department heads, managers, supervisors, vendors, and others, to solicit cooperation and resolve problems."
+      },
+      {
+        "task_id": "CISM-003",
+        "description": "Review project plans to plan and coordinate project activity."
+      },
+      {
+        "task_id": "CISM-004",
+        "description": "Assign and review the work of systems analysts, programmers, and other computer-related workers."
+      },
+      {
+        "task_id": "CISM-005",
+        "description": "Provide users with technical support for computer problems."
+      },
+      {
+        "task_id": "CISM-006",
+        "description": "Develop computer information resources, providing for data security and control, strategic computing, and disaster recovery."
+      },
+      {
+        "task_id": "CISM-007",
+        "description": "Recruit, hire, train and supervise staff, or participate in staffing decisions."
+      },
+      {
+        "task_id": "CISM-008",
+        "description": "Stay abreast of advances in technology."
+      },
+      {
+        "task_id": "CISM-009",
+        "description": "Consult with users, management, vendors, and technicians to assess computing needs and system requirements."
+      },
+      {
+        "task_id": "CISM-010",
+        "description": "Develop and interpret organizational goals, policies, and procedures."
+      },
+      {
+        "task_id": "CISM-011",
+        "description": "Evaluate the organization's technology use and needs and recommend improvements, such as hardware and software upgrades."
+      },
+      {
+        "task_id": "CISM-012",
+        "description": "Review and approve all systems charts and programs prior to their implementation."
+      },
+      {
+        "task_id": "CISM-013",
+        "description": "Prepare and review operational reports or project progress reports."
+      },
+      {
+        "task_id": "CISM-014",
+        "description": "Evaluate data processing proposals to assess project feasibility and requirements."
+      },
+      {
+        "task_id": "CISM-015",
+        "description": "Control operational budget and expenditures."
+      },
+      {
+        "task_id": "CISM-016",
+        "description": "Purchase necessary equipment."
+      },
+      {
+        "task_id": "CISM-017",
+        "description": "Manage backup, security and user help systems."
+      }
+    ]
+  },
+  {
+    "role_id": "CUSS",
+    "role": "Computer User Support Specialists",
+    "tasks": [
+      {
+        "task_id": "CUSS-001",
+        "description": "Oversee the daily performance of computer systems."
+      },
+      {
+        "task_id": "CUSS-002",
+        "description": "Set up equipment for employee use, performing or ensuring proper installation of cables, operating systems, or appropriate software."
+      },
+      {
+        "task_id": "CUSS-003",
+        "description": "Read technical manuals, confer with users, or conduct computer diagnostics to investigate and resolve problems or to provide technical assistance and support."
+      },
+      {
+        "task_id": "CUSS-004",
+        "description": "Answer user inquiries regarding computer software or hardware operation to resolve problems."
+      },
+      {
+        "task_id": "CUSS-005",
+        "description": "Install and perform minor repairs to hardware, software, or peripheral equipment, following design or installation specifications."
+      },
+      {
+        "task_id": "CUSS-006",
+        "description": "Confer with staff, users, and management to establish requirements for new systems or modifications."
+      },
+      {
+        "task_id": "CUSS-007",
+        "description": "Enter commands and observe system functioning to verify correct operations and detect errors."
+      },
+      {
+        "task_id": "CUSS-008",
+        "description": "Maintain records of daily data communication transactions, problems and remedial actions taken, or installation activities."
+      },
+      {
+        "task_id": "CUSS-009",
+        "description": "Refer major hardware or software problems or defective products to vendors or technicians for service."
+      },
+      {
+        "task_id": "CUSS-010",
+        "description": "Prepare evaluations of software or hardware, and recommend improvements or upgrades."
+      },
+      {
+        "task_id": "CUSS-011",
+        "description": "Develop training materials and procedures, or train users in the proper use of hardware or software."
+      },
+      {
+        "task_id": "CUSS-012",
+        "description": "Inspect equipment and read order sheets to prepare for delivery to users."
+      },
+      {
+        "task_id": "CUSS-013",
+        "description": "Read trade magazines and technical manuals, or attend conferences and seminars to maintain knowledge of hardware and software."
+      },
+      {
+        "task_id": "CUSS-014",
+        "description": "Conduct office automation feasibility studies, including workflow analysis, space design, or cost comparison analysis."
+      },
+      {
+        "task_id": "CUSS-015",
+        "description": "Hire, supervise, and direct workers engaged in special project work, problem-solving, monitoring, and installation of data communication equipment and software."
+      },
+      {
+        "task_id": "CUSS-016",
+        "description": "Modify and customize commercial programs for internal needs."
+      }
+    ]
+  },
+  {
+    "role_id": "WA",
+    "role": "Web Administrators",
+    "tasks": [
+      {
+        "task_id": "WA-001",
+        "description": "Monitor systems for intrusions or denial of service attacks, and report security breaches to appropriate personnel."
+      },
+      {
+        "task_id": "WA-002",
+        "description": "Identify or document backup or recovery plans."
+      },
+      {
+        "task_id": "WA-003",
+        "description": "Back up or modify applications and related data to provide for disaster recovery."
+      },
+      {
+        "task_id": "WA-004",
+        "description": "Correct testing-identified problems, or recommend actions for their resolution."
+      },
+      {
+        "task_id": "WA-005",
+        "description": "Identify, standardize, and communicate levels of access and security."
+      },
+      {
+        "task_id": "WA-006",
+        "description": "Determine sources of Web page or server problems, and take action to correct such problems."
+      },
+      {
+        "task_id": "WA-007",
+        "description": "Implement updates, upgrades, and patches in a timely manner to limit loss of service."
+      },
+      {
+        "task_id": "WA-008",
+        "description": "Implement Web site security measures, such as firewalls or message encryption."
+      },
+      {
+        "task_id": "WA-009",
+        "description": "Collaborate with development teams to discuss, analyze, or resolve usability issues."
+      },
+      {
+        "task_id": "WA-010",
+        "description": "Test issues such as system integration, performance, and system security on a regular schedule or after any major program modifications."
+      },
+      {
+        "task_id": "WA-011",
+        "description": "Perform user testing or usage analyses to determine Web sites' effectiveness or usability."
+      },
+      {
+        "task_id": "WA-012",
+        "description": "Document application and Web site changes or change procedures."
+      },
+      {
+        "task_id": "WA-013",
+        "description": "Track, compile, and analyze Web site usage data."
+      },
+      {
+        "task_id": "WA-014",
+        "description": "Test backup or recovery plans regularly and resolve any problems."
+      },
+      {
+        "task_id": "WA-015",
+        "description": "Recommend Web site improvements and develop budgets to support recommendations."
+      },
+      {
+        "task_id": "WA-016",
+        "description": "Review or update Web page content or links in a timely manner, using appropriate tools."
+      },
+      {
+        "task_id": "WA-017",
+        "description": "Install or configure Web server software or hardware to ensure that directory structure is well-defined, logical, and secure, and that files are named properly."
+      },
+      {
+        "task_id": "WA-018",
+        "description": "Gather, analyze, or document user feedback to locate or resolve sources of problems."
+      },
+      {
+        "task_id": "WA-019",
+        "description": "Set up or maintain monitoring tools on Web servers or Web sites."
+      },
+      {
+        "task_id": "WA-020",
+        "description": "Monitor Web developments through continuing education, reading, or participation in professional conferences, workshops, or groups."
+      },
+      {
+        "task_id": "WA-021",
+        "description": "Develop or document style guidelines for Web site content."
+      },
+      {
+        "task_id": "WA-022",
+        "description": "Develop Web site performance metrics."
+      },
+      {
+        "task_id": "WA-023",
+        "description": "Collaborate with Web developers to create and operate internal and external Web sites, or to manage projects, such as e-marketing campaigns."
+      },
+      {
+        "task_id": "WA-024",
+        "description": "Identify or address interoperability requirements."
+      },
+      {
+        "task_id": "WA-025",
+        "description": "Develop or implement procedures for ongoing Web site revision."
+      },
+      {
+        "task_id": "WA-026",
+        "description": "Check and analyze operating system or application log files regularly to verify proper system performance."
+      },
+      {
+        "task_id": "WA-027",
+        "description": "Provide training or technical assistance in Web site implementation or use."
+      },
+      {
+        "task_id": "WA-028",
+        "description": "Evaluate testing routines or procedures for adequacy, sufficiency, and effectiveness."
+      },
+      {
+        "task_id": "WA-029",
+        "description": "Inform Web site users of problems, problem resolutions, or application changes and updates."
+      },
+      {
+        "task_id": "WA-030",
+        "description": "Document installation or configuration procedures to allow maintenance and repetition."
+      },
+      {
+        "task_id": "WA-031",
+        "description": "Develop testing routines and procedures."
+      },
+      {
+        "task_id": "WA-032",
+        "description": "Test new software packages for use in Web operations or other applications."
+      },
+      {
+        "task_id": "WA-033",
+        "description": "Develop and implement marketing plans for home pages, including print advertising or advertisement rotation."
+      },
+      {
+        "task_id": "WA-034",
+        "description": "Evaluate or recommend server hardware or software."
+      },
+      {
+        "task_id": "WA-035",
+        "description": "Administer internet or intranet infrastructure, including Web, file, and mail servers."
+      }
+    ]
+  },
+  {
+    "role_id": "ISE",
+    "role": "Information Security Engineers",
+    "tasks": [
+      {
+        "task_id": "ISE-001",
+        "description": "Identify security system weaknesses, using penetration tests."
+      },
+      {
+        "task_id": "ISE-002",
+        "description": "Coordinate monitoring of networks or systems for security breaches or intrusions."
+      },
+      {
+        "task_id": "ISE-003",
+        "description": "Assess the quality of security controls, using performance indicators."
+      },
+      {
+        "task_id": "ISE-004",
+        "description": "Train staff on, and oversee the use of, information security standards, policies, and best practices."
+      },
+      {
+        "task_id": "ISE-005",
+        "description": "Scan networks, using vulnerability assessment tools to identify vulnerabilities."
+      },
+      {
+        "task_id": "ISE-006",
+        "description": "Develop response and recovery strategies for security breaches."
+      },
+      {
+        "task_id": "ISE-007",
+        "description": "Conduct investigations of information security breaches to identify vulnerabilities and evaluate the damage."
+      },
+      {
+        "task_id": "ISE-008",
+        "description": "Develop or install software, such as firewalls and data encryption programs, to protect sensitive information."
+      },
+      {
+        "task_id": "ISE-009",
+        "description": "Oversee development of plans to safeguard computer files against accidental or unauthorized modification, destruction, or disclosure or to meet emergency data processing needs."
+      },
+      {
+        "task_id": "ISE-010",
+        "description": "Identify or implement solutions to information security problems."
+      },
+      {
+        "task_id": "ISE-011",
+        "description": "Develop information security standards and best practices."
+      },
+      {
+        "task_id": "ISE-012",
+        "description": "Recommend information security enhancements to management."
+      },
+      {
+        "task_id": "ISE-013",
+        "description": "Oversee performance of risk assessment or execution of system tests to ensure the functioning of data processing activities or security measures."
+      },
+      {
+        "task_id": "ISE-014",
+        "description": "Coordinate vulnerability assessments or analysis of information security systems."
+      },
+      {
+        "task_id": "ISE-015",
+        "description": "Review security assessments for computing environments or check for compliance with cybersecurity standards and regulations."
+      },
+      {
+        "task_id": "ISE-016",
+        "description": "Troubleshoot security and network problems."
+      },
+      {
+        "task_id": "ISE-017",
+        "description": "Coordinate documentation of computer security or emergency measure policies, procedures, or tests."
+      },
+      {
+        "task_id": "ISE-018",
+        "description": "Develop or implement software tools to assist in the detection, prevention, and analysis of security threats."
+      },
+      {
+        "task_id": "ISE-019",
+        "description": "Write reports regarding investigations of information security breaches or network evaluations."
+      },
+      {
+        "task_id": "ISE-020",
+        "description": "Provide technical support to computer users for installation and use of security products."
+      }
+    ]
+  },
+  {
+    "role_id": "DBA",
+    "role": "Database Architects",
+    "tasks": [
+      {
+        "task_id": "DBA-001",
+        "description": "Develop and document database architectures."
+      },
+      {
+        "task_id": "DBA-002",
+        "description": "Collaborate with system architects, software architects, design analysts, and others to understand business or industry requirements."
+      },
+      {
+        "task_id": "DBA-003",
+        "description": "Develop database architectural strategies at the modeling, design and implementation stages to address business or industry requirements."
+      },
+      {
+        "task_id": "DBA-004",
+        "description": "Design databases to support business applications, ensuring system scalability, security, performance, and reliability."
+      },
+      {
+        "task_id": "DBA-005",
+        "description": "Develop data models for applications, metadata tables, views or related database structures."
+      },
+      {
+        "task_id": "DBA-006",
+        "description": "Design database applications, such as interfaces, data transfer mechanisms, global temporary tables, data partitions, and function-based indexes to enable efficient access of the generic database structure."
+      },
+      {
+        "task_id": "DBA-007",
+        "description": "Develop methods for integrating different products so they work properly together, such as customizing commercial databases to fit specific needs."
+      },
+      {
+        "task_id": "DBA-008",
+        "description": "Create and enforce database development standards."
+      },
+      {
+        "task_id": "DBA-009",
+        "description": "Document and communicate database schemas, using accepted notations."
+      },
+      {
+        "task_id": "DBA-010",
+        "description": "Develop data model describing data elements and their use, following procedures and using pen, template or computer software."
+      },
+      {
+        "task_id": "DBA-011",
+        "description": "Work as part of a project team to coordinate database development and determine project scope and limitations."
+      },
+      {
+        "task_id": "DBA-012",
+        "description": "Identify and evaluate industry trends in database systems to serve as a source of information and advice for upper management."
+      },
+      {
+        "task_id": "DBA-013",
+        "description": "Set up database clusters, backup, or recovery processes."
+      },
+      {
+        "task_id": "DBA-014",
+        "description": "Demonstrate database technical functionality, such as performance, security and reliability."
+      },
+      {
+        "task_id": "DBA-015",
+        "description": "Develop load-balancing processes to eliminate down time for backup processes."
+      },
+      {
+        "task_id": "DBA-016",
+        "description": "Plan and install upgrades of database management system software to enhance database performance."
+      },
+      {
+        "task_id": "DBA-017",
+        "description": "Identify, evaluate and recommend hardware or software technologies to achieve desired database performance."
+      },
+      {
+        "task_id": "DBA-018",
+        "description": "Test programs or databases, correct errors, and make necessary modifications."
+      },
+      {
+        "task_id": "DBA-019",
+        "description": "Identify and correct deviations from database development standards."
+      },
+      {
+        "task_id": "DBA-020",
+        "description": "Review project requests describing database user needs to estimate time and cost required to accomplish project."
+      },
+      {
+        "task_id": "DBA-021",
+        "description": "Write and code logical and physical database descriptions, and specify identifiers of database to management system or direct others in coding descriptions."
+      },
+      {
+        "task_id": "DBA-022",
+        "description": "Develop or maintain archived procedures, procedural codes, or queries for applications."
+      },
+      {
+        "task_id": "DBA-023",
+        "description": "Provide technical support to junior staff or clients."
+      },
+      {
+        "task_id": "DBA-024",
+        "description": "Establish and calculate optimum values for database parameters, using manuals and calculators."
+      },
+      {
+        "task_id": "DBA-025",
+        "description": "Train users and answer questions."
+      }
+    ]
+  }
+]
